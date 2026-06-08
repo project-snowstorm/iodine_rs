@@ -18,7 +18,7 @@ exitcode = "1.1.2"
 # default backend miniz_oxide produces slightly different compression than the C lib used by iodined
 flate2 = { version = "1.0.25", features = ["zlib-ng"], default-features = false }
 md-5 = "0.10.5"
-rand = "0.8.5"
+rand = "0.8.6"
 serde = { version = "1.0.152", features = ["derive"] }
 strum = { version = "0.24.1", features = ["derive"] }
 thiserror = "1.0.39"
